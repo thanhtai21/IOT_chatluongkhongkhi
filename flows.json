@@ -1,0 +1,73 @@
+[
+    {
+        "id": "c3e675ce4a410d52",
+        "type": "ui_chart",
+        "z": "960b20f3ed8ca94b",
+        "name": "",
+        "group": "b259a6cce7041388",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "label": "chất lượng không khí",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 620,
+        "y": 380,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "b259a6cce7041388",
+        "type": "ui_group",
+        "name": "Giám sát không khí",
+        "tab": "e5fc227c8ba7f2fd",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "e5fc227c8ba7f2fd",
+        "type": "ui_tab",
+        "name": "trang chính",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "4c92a07a692825be",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6"
+        }
+    }
+]

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "author": "Anonymous maker",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 38.4, "left": -4.76, "attrs": {} },
+    { "type": "wokwi-led", "id": "led1", "top": -80.4, "left": 32.6, "attrs": { "color": "red" } },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 3.95,
+      "left": 86.4,
+      "attrs": { "value": "1000" }
+    },
+    { "type": "wokwi-dht22", "id": "dht1", "top": 19.5, "left": 244.2, "attrs": {} },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": -103.2,
+      "left": 136.2,
+      "attrs": { "volume": "0.1" }
+    },
+    { "type": "wokwi-gas-sensor", "id": "gas1", "top": 108.3, "left": -213.8, "attrs": {} }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+    [ "dht1:VCC", "esp:3V3", "red", [ "v144", "h-297.6", "v-211.2", "h38.25" ] ],
+    [ "dht1:GND", "esp:GND.1", "black", [ "v124.8", "h-307.2", "v-48", "h19.05" ] ],
+    [ "dht1:SDA", "esp:21", "green", [ "v19.2", "h-38.3", "v-48" ] ],
+    [ "gas1:VCC", "esp:3V3", "red", [ "h28.8", "v-0.9", "h19.2", "v-86.4" ] ],
+    [ "gas1:GND", "esp:GND.1", "black", [ "h28.8", "v47.2" ] ],
+    [ "gas1:AOUT", "esp:34", "green", [ "v-9.6", "h57.45" ] ],
+    [ "led1:C", "esp:GND.2", "green", [ "v67.2", "h48.4" ] ],
+    [ "led1:A", "r1:1", "green", [ "v0" ] ],
+    [ "r1:2", "esp:22", "green", [ "v0" ] ],
+    [ "bz1:2", "esp:23", "green", [ "v0" ] ],
+    [ "bz1:1", "esp:GND.2", "green", [ "v0" ] ]
+  ],
+  "dependencies": {}
+}
